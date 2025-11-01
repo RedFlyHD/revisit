@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --animation-duration: 200ms;
+    --animation-easing: cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  * {
+    @apply transition-colors;
+    transition-duration: var(--animation-duration);
+    transition-timing-function: var(--animation-easing);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-white dark:bg-gray-900 text-gray-900 dark:text-white;
+  }
+}
+
+@layer utilities {
+  .animate-fadeIn {
+    animation: fadeIn var(--animation-duration) var(--animation-easing);
+  }
+
+  .animate-scaleIn {
+    animation: scaleIn 0.3s var(--animation-easing);
+  }
+
+  .animate-slideUp {
+    animation: slideUp var(--animation-duration) var(--animation-easing);
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+}

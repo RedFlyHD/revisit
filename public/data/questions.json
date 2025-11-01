@@ -1,0 +1,3148 @@
+{
+  "meta": {
+    "FORMAT": "Revisit questions_pro_multi.json v2.1",
+    "version": "2.1",
+    "locale": "fr-FR",
+    "source": "banque-verifications-23_01_2023.pdf (DSR/BRPCE) + consolidation 2025",
+    "license": "Usage éducatif / non commercial",
+    "generatedAt": "2025-11-01T20:37:21.585826Z",
+    "count": 65,
+    "notes": {
+      "types": {
+        "mcq": "Choix unique (inclut Oui/Non via choices=['Oui','Non'])",
+        "msq": "Choix multiples (nouveau type, utiliser 'correctIndices')",
+        "action": "Procédures de manipulation (théoriques, guidées par étapes)"
+      },
+      "explanations": "Ajout d’un champ 'proExplanation' structuré (principle/risks/how/exam_tip/common_errors) et enrichissement de 'explanation'. Pour les items 'action' : ajout de 'stepsDetailed'.",
+      "multi_correct": "Ajout de 'correctIndices' (liste d’indices corrects), 'answers' (texte des bonnes réponses), 'answerKind' ('single' | 'multiple'). Les champs hérités 'correctIndex' et 'answer' sont conservés pour compatibilité mais l’UI doit désormais utiliser 'correctIndices' / 'answers'."
+    }
+  },
+  "themes": [
+    {
+      "id": "qser",
+      "label": "Questions de sécurité routière"
+    },
+    {
+      "id": "ps",
+      "label": "Premiers secours"
+    },
+    {
+      "id": "vi",
+      "label": "Vérifications intérieures"
+    },
+    {
+      "id": "ve",
+      "label": "Vérifications extérieures"
+    }
+  ],
+  "items": [
+    {
+      "id": "QSER-001",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Pourquoi doit-on régler la hauteur des feux ?",
+      "media": null,
+      "choices": [
+        "Pour améliorer l'esthétique du véhicule",
+        "Pour ne pas éblouir les autres usagers",
+        "Pour consommer moins de carburant",
+        "Pour augmenter la puissance d'éclairage"
+      ],
+      "correctIndex": 1,
+      "answer": "Pour ne pas éblouir les autres usagers",
+      "explanation": "Un mauvais réglage éblouit les autres usagers et réduit la sécurité. Adapter la hauteur des projecteurs à la charge assure éclairage optimal sans éblouir. Risques : Faisceau trop haut ⇒ éblouissement ; trop bas ⇒ portée réduite. Comment faire : Utiliser la molette de correcteur de site selon charge (0 à 3) ; vérifier sur mur/terrain plat. Astuce examen : Mots clés « ne pas éblouir » et « adapter à la charge ». Erreurs fréquentes : Confondre avec puissance d’ampoule ; oublier de remettre sur 0 à vide.",
+      "difficulty": "easy",
+      "tags": [
+        "feux",
+        "réglage"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Adapter la hauteur des projecteurs à la charge assure éclairage optimal sans éblouir.",
+        "risks": "Faisceau trop haut ⇒ éblouissement ; trop bas ⇒ portée réduite.",
+        "how": "Utiliser la molette de correcteur de site selon charge (0 à 3) ; vérifier sur mur/terrain plat.",
+        "exam_tip": "Mots clés « ne pas éblouir » et « adapter à la charge ».",
+        "common_errors": "Confondre avec puissance d’ampoule ; oublier de remettre sur 0 à vide."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Pour ne pas éblouir les autres usagers"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-002",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Pourquoi utiliser un liquide lave‑glace spécial en hiver ?",
+      "media": null,
+      "choices": [
+        "Pour éviter le gel du liquide",
+        "Pour nettoyer les jantes",
+        "Pour éviter la formation de buée dans l’habitacle",
+        "Pour mieux dégraisser le moteur"
+      ],
+      "correctIndex": 0,
+      "answer": "Pour éviter le gel du liquide",
+      "explanation": "Le liquide hiver contient des agents antigel. Le liquide hiver contient des agents antigel pour rester fluide à basse température. Risques : Gel du circuit ⇒ gicleurs/pompe bloqués, pare‑brise sale, visibilité dégradée. Comment faire : Utiliser un lave‑glace spécifié hiver (souvent −20 °C ou −30 °C). Purger l’ancien mélange si doute. Astuce examen : Si on parle « en hiver » → chercher l’idée d’antigel/visibilité. Erreurs fréquentes : Mettre de l’eau seule ; confondre avec liquide de refroidissement.",
+      "difficulty": "easy",
+      "tags": [
+        "lave-glace",
+        "hiver"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le liquide hiver contient des agents antigel pour rester fluide à basse température.",
+        "risks": "Gel du circuit ⇒ gicleurs/pompe bloqués, pare‑brise sale, visibilité dégradée.",
+        "how": "Utiliser un lave‑glace spécifié hiver (souvent −20 °C ou −30 °C). Purger l’ancien mélange si doute.",
+        "exam_tip": "Si on parle « en hiver » → chercher l’idée d’antigel/visibilité.",
+        "common_errors": "Mettre de l’eau seule ; confondre avec liquide de refroidissement."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Pour éviter le gel du liquide"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-003",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Quel est l’intérêt de la position « nuit » du rétroviseur intérieur ?",
+      "media": null,
+      "choices": [
+        "Ne pas être ébloui par le véhicule suiveur",
+        "Voir plus loin la nuit",
+        "Réchauffer l'habitacle",
+        "Activer la caméra de recul"
+      ],
+      "correctIndex": 0,
+      "answer": "Ne pas être ébloui par le véhicule suiveur",
+      "explanation": "La position nuit limite l'éblouissement des phares derrière vous. La position « nuit » (ou miroir électrochrome) réduit l’éblouissement arrière. Risques : Éblouissement = fatigue visuelle, réactions tardives. Comment faire : Bascule manuelle (petit levier) ou automatique selon version. Astuce examen : Mot‑clé « ne pas être ébloui par le suiveur ». Erreurs fréquentes : Croire que ça « éclaire mieux » ou active une caméra.",
+      "difficulty": "easy",
+      "tags": [
+        "rétroviseur",
+        "nuit"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "La position « nuit » (ou miroir électrochrome) réduit l’éblouissement arrière.",
+        "risks": "Éblouissement = fatigue visuelle, réactions tardives.",
+        "how": "Bascule manuelle (petit levier) ou automatique selon version.",
+        "exam_tip": "Mot‑clé « ne pas être ébloui par le suiveur ».",
+        "common_errors": "Croire que ça « éclaire mieux » ou active une caméra."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Ne pas être ébloui par le véhicule suiveur"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-004",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Où trouver les pressions préconisées des pneumatiques ?",
+      "media": null,
+      "choices": [
+        "Sur la batterie",
+        "Sur une plaque de portière / notice / trappe à carburant",
+        "Sur le pare‑chocs arrière",
+        "Uniquement sur Internet"
+      ],
+      "correctIndex": 1,
+      "answer": "Sur une plaque de portière / notice / trappe à carburant",
+      "explanation": "Les pressions sont indiquées sur l’étiquette constructeur, la notice ou la trappe. Une bonne pression garantit adhérence, freinage et longévité. Risques : Sous‑gonflage → surchauffe, usure/éclatement ; sur‑gonflage → adhérence réduite. Comment faire : Vérifier à froid 1×/mois et avant long trajet ; se référer à l’étiquette (portière/trappe/notice). Astuce examen : « Chaque mois + avant long trajet » = formule standard. Erreurs fréquentes : Se fier uniquement au TPMS ; régler à chaud.",
+      "difficulty": "medium",
+      "tags": [
+        "pneus",
+        "pression"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une bonne pression garantit adhérence, freinage et longévité.",
+        "risks": "Sous‑gonflage → surchauffe, usure/éclatement ; sur‑gonflage → adhérence réduite.",
+        "how": "Vérifier à froid 1×/mois et avant long trajet ; se référer à l’étiquette (portière/trappe/notice).",
+        "exam_tip": "« Chaque mois + avant long trajet » = formule standard.",
+        "common_errors": "Se fier uniquement au TPMS ; régler à chaud."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Sur une plaque de portière / notice / trappe à carburant"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-005",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Comment détecter l’usure des balais d’essuie‑glace en circulation ?",
+      "media": null,
+      "choices": [
+        "Ils font du bruit moteur",
+        "Ils laissent des traces par temps de pluie",
+        "Le volant vibre",
+        "Le témoin d’huile s’allume"
+      ],
+      "correctIndex": 1,
+      "answer": "Ils laissent des traces par temps de pluie",
+      "explanation": "Des traces indiquent des balais usés à remplacer. Ils laissent des traces par temps de pluie. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "essuie-glace"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Ils laissent des traces par temps de pluie. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Ils laissent des traces par temps de pluie"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-006",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Quelles précautions prendre lors du remplissage du réservoir ?",
+      "media": null,
+      "choices": [
+        "Couper le moteur, ne pas fumer ni téléphoner",
+        "Ouvrir toutes les vitres",
+        "Activer les feux de détresse",
+        "Mettre le frein de parking"
+      ],
+      "correctIndex": 0,
+      "answer": "Couper le moteur, ne pas fumer ni téléphoner",
+      "explanation": "Ce sont des règles de sécurité essentielles à la station. À la station, on élimine sources d’ignition et on coupe tout. Risques : Incendie/explosion en présence de vapeurs d’hydrocarbures. Comment faire : Couper moteur, ne pas fumer, pas de téléphone, décharger électricité statique en touchant le pistolet métal. Astuce examen : La triade « couper moteur, ne pas fumer ni téléphoner » est attendue. Erreurs fréquentes : Laisser tourner pour la clim ; poser briquet/téléphone sur la borne.",
+      "difficulty": "easy",
+      "tags": [
+        "carburant",
+        "sécurité"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "À la station, on élimine sources d’ignition et on coupe tout.",
+        "risks": "Incendie/explosion en présence de vapeurs d’hydrocarbures.",
+        "how": "Couper moteur, ne pas fumer, pas de téléphone, décharger électricité statique en touchant le pistolet métal.",
+        "exam_tip": "La triade « couper moteur, ne pas fumer ni téléphoner » est attendue.",
+        "common_errors": "Laisser tourner pour la clim ; poser briquet/téléphone sur la borne."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Couper le moteur, ne pas fumer ni téléphoner"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-007",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Quel est le danger de compléter le liquide de refroidissement moteur chaud ?",
+      "media": null,
+      "choices": [
+        "Aucun, c’est conseillé",
+        "Risque de brûlure",
+        "Perte de garantie",
+        "Usure de la batterie"
+      ],
+      "correctIndex": 1,
+      "answer": "Risque de brûlure",
+      "explanation": "La pression peut projeter du liquide bouillant à l’ouverture. Le circuit est sous pression à chaud ; l’ouverture peut projeter du liquide bouillant. Risques : Brûlures graves visage/mains. Comment faire : Attendre refroidissement complet ; ouvrir lentement avec chiffon ; compléter au niveau indiqué. Astuce examen : Mots clés « risque de brûlure ». Erreurs fréquentes : Ouvrir dès l’arrêt moteur.",
+      "difficulty": "easy",
+      "tags": [
+        "refroidissement",
+        "sécurité"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le circuit est sous pression à chaud ; l’ouverture peut projeter du liquide bouillant.",
+        "risks": "Brûlures graves visage/mains.",
+        "how": "Attendre refroidissement complet ; ouvrir lentement avec chiffon ; compléter au niveau indiqué.",
+        "exam_tip": "Mots clés « risque de brûlure ».",
+        "common_errors": "Ouvrir dès l’arrêt moteur."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Risque de brûlure"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-008",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Conséquence d’une panne de dégivrage de la lunette arrière ?",
+      "media": null,
+      "choices": [
+        "Surchauffe du moteur",
+        "Absence de visibilité arrière",
+        "Usure des pneus",
+        "Augmentation de consommation"
+      ],
+      "correctIndex": 1,
+      "answer": "Absence de visibilité arrière",
+      "explanation": "Sans dégivrage, la visibilité arrière devient insuffisante. Le dégivrage/désembuage restaure la visibilité arrière/avant. Risques : Visibilité insuffisante = manœuvres dangereuses et infraction. Comment faire : Utiliser résistance de lunette (AR) ; pour l’AV : air chaud + clim + flux pare‑brise. Astuce examen : Associer visibilité au bon dispositif. Erreurs fréquentes : Attendre que ça parte tout seul ; essuyer avec la main.",
+      "difficulty": "easy",
+      "tags": [
+        "visibilité",
+        "dégivrage"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le dégivrage/désembuage restaure la visibilité arrière/avant.",
+        "risks": "Visibilité insuffisante = manœuvres dangereuses et infraction.",
+        "how": "Utiliser résistance de lunette (AR) ; pour l’AV : air chaud + clim + flux pare‑brise.",
+        "exam_tip": "Associer visibilité au bon dispositif.",
+        "common_errors": "Attendre que ça parte tout seul ; essuyer avec la main."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Absence de visibilité arrière"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-009",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Un clignotant qui clignote plus rapidement signifie…",
+      "media": null,
+      "choices": [
+        "La batterie est faible",
+        "Une ampoule est défectueuse",
+        "Le régulateur est activé",
+        "Les feux de détresse sont allumés"
+      ],
+      "correctIndex": 1,
+      "answer": "Une ampoule est défectueuse",
+      "explanation": "Le rythme rapide signale souvent une ampoule grillée. Le clignotement accéléré indique une ampoule HS sur le circuit. Risques : Signalisation défaillante ⇒ incompréhensions, infraction. Comment faire : Contrôler l’ampoule correspondante (avant/AR) et la remplacer ; vérifier fusible si doute. Astuce examen : Chercher « ampoule défectueuse ». Erreurs fréquentes : Penser à la batterie ou à l’ABS.",
+      "difficulty": "easy",
+      "tags": [
+        "clignotant",
+        "ampoule"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le clignotement accéléré indique une ampoule HS sur le circuit.",
+        "risks": "Signalisation défaillante ⇒ incompréhensions, infraction.",
+        "how": "Contrôler l’ampoule correspondante (avant/AR) et la remplacer ; vérifier fusible si doute.",
+        "exam_tip": "Chercher « ampoule défectueuse ».",
+        "common_errors": "Penser à la batterie ou à l’ABS."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Une ampoule est défectueuse"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-010",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Dans quels cas utilise‑t‑on les feux de brouillard arrière ?",
+      "media": null,
+      "choices": [
+        "Par temps de pluie forte uniquement",
+        "Par brouillard et chute de neige",
+        "À la tombée de la nuit",
+        "En ville pour être mieux vu"
+      ],
+      "correctIndex": 1,
+      "answer": "Par brouillard et chute de neige",
+      "explanation": "Ils sont réservés au brouillard et à la neige pour ne pas éblouir. Les feux de brouillard arrière sont très puissants et n’ont qu’un but : être vu par très mauvaise visibilité. Risques : Usage hors brouillard/neige ⇒ éblouissement fort, gêne, verbalisation possible. Comment faire : Allumer uniquement par brouillard dense ou chute de neige. Couper dès que la visibilité redevient suffisante. Astuce examen : Si on te parle de « forte pluie » → réponse : NON pour les feux AR (OK pour l’avant sur certains véhicules). Erreurs fréquentes : Penser qu’ils aident à mieux voir : ils servent à être vu. Les laisser allumés en file dense.",
+      "difficulty": "easy",
+      "tags": [
+        "brouillard",
+        "feux"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Les feux de brouillard arrière sont très puissants et n’ont qu’un but : être vu par très mauvaise visibilité.",
+        "risks": "Usage hors brouillard/neige ⇒ éblouissement fort, gêne, verbalisation possible.",
+        "how": "Allumer uniquement par brouillard dense ou chute de neige. Couper dès que la visibilité redevient suffisante.",
+        "exam_tip": "Si on te parle de « forte pluie » → réponse : NON pour les feux AR (OK pour l’avant sur certains véhicules).",
+        "common_errors": "Penser qu’ils aident à mieux voir : ils servent à être vu. Les laisser allumés en file dense."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Par brouillard et chute de neige"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-011",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Taux d’alcoolémie maximal en période de permis probatoire ?",
+      "media": null,
+      "choices": [
+        "0,5 g/L de sang",
+        "0,2 g/L de sang",
+        "0,8 g/L de sang",
+        "1 verre quel que soit le taux"
+      ],
+      "correctIndex": 1,
+      "answer": "0,2 g/L de sang",
+      "explanation": "Le seuil est 0,2 g/L, ce qui équivaut en pratique à 0 verre. En probatoire, la tolérance est quasi nulle (0,2 g/L sang ≈ 0 mg/L pratique). Risques : Capacités altérées + risque de suspension et retrait de points majoré. Comment faire : S’abstenir de consommer avant de conduire ; prévoir conducteur sobre, taxi, etc. Astuce examen : « 0,2 g/L » et « en pratique 0 verre ». Erreurs fréquentes : Croire qu’un seul verre passe ; confondre g/L et mg/L air expiré.",
+      "difficulty": "medium",
+      "tags": [
+        "alcool",
+        "probatoire"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "En probatoire, la tolérance est quasi nulle (0,2 g/L sang ≈ 0 mg/L pratique).",
+        "risks": "Capacités altérées + risque de suspension et retrait de points majoré.",
+        "how": "S’abstenir de consommer avant de conduire ; prévoir conducteur sobre, taxi, etc.",
+        "exam_tip": "« 0,2 g/L » et « en pratique 0 verre ».",
+        "common_errors": "Croire qu’un seul verre passe ; confondre g/L et mg/L air expiré."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "0,2 g/L de sang"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-012",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Pourquoi bien régler son volant ? (deux raisons valides)",
+      "media": null,
+      "choices": [
+        "Confort et accessibilité aux commandes",
+        "Moins d’usure des pneus",
+        "Efficacité des airbags et visibilité du tableau de bord",
+        "Moins de consommation"
+      ],
+      "correctIndex": 0,
+      "answer": "Confort et accessibilité aux commandes",
+      "explanation": "Objectif : confort, visibilité et sécurité (airbags). Un bon réglage assure posture, accès commandes et efficacité des dispositifs de sécurité. Risques : Airbag mal positionné, tableau de bord illisible, fatigue. Comment faire : Distance buste/volant ~25 cm, poignets posés en haut du volant bras légèrement fléchis, volant centré sur le torse. Astuce examen : Citer « confort/commandes + visibilité/airbag ». Erreurs fréquentes : Chercher un lien avec pneus/consommation.",
+      "difficulty": "medium",
+      "tags": [
+        "volant",
+        "airbags"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Un bon réglage assure posture, accès commandes et efficacité des dispositifs de sécurité.",
+        "risks": "Airbag mal positionné, tableau de bord illisible, fatigue.",
+        "how": "Distance buste/volant ~25 cm, poignets posés en haut du volant bras légèrement fléchis, volant centré sur le torse.",
+        "exam_tip": "Citer « confort/commandes + visibilité/airbag ».",
+        "common_errors": "Chercher un lien avec pneus/consommation."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Confort et accessibilité aux commandes"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-013",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Conséquence d’un niveau insuffisant de liquide de frein ?",
+      "media": null,
+      "choices": [
+        "Usure rapide des pneus",
+        "Perte d’efficacité du freinage",
+        "Surchauffe moteur",
+        "Augmentation du bruit"
+      ],
+      "correctIndex": 1,
+      "answer": "Perte d’efficacité du freinage",
+      "explanation": "Le freinage devient moins efficace, danger ! Le niveau reflète l’état du circuit et l’usure des plaquettes. Risques : Perte d’efficacité/longueur de freinage accrue ; fuite possible. Comment faire : Lire entre MINI/MAXI sur bocal, à plat moteur froid ; si bas → contrôle en atelier. Astuce examen : Réponse : perte d’efficacité. Erreurs fréquentes : Compléter sans chercher la cause.",
+      "difficulty": "easy",
+      "tags": [
+        "frein"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le niveau reflète l’état du circuit et l’usure des plaquettes.",
+        "risks": "Perte d’efficacité/longueur de freinage accrue ; fuite possible.",
+        "how": "Lire entre MINI/MAXI sur bocal, à plat moteur froid ; si bas → contrôle en atelier.",
+        "exam_tip": "Réponse : perte d’efficacité.",
+        "common_errors": "Compléter sans chercher la cause."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Perte d’efficacité du freinage"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-014",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Dans quel cas utiliser l’appel lumineux ?",
+      "media": null,
+      "choices": [
+        "Pour prévenir d’un danger",
+        "Pour remercier un conducteur",
+        "Pour saluer un ami",
+        "Pour économiser le klaxon"
+      ],
+      "correctIndex": 0,
+      "answer": "Pour prévenir d’un danger",
+      "explanation": "Il sert à avertir, notamment d’un danger ou de votre approche. L’appel lumineux sert à avertir brièvement de sa présence ou d’un danger. Risques : Usage abusif = éblouissement ou intimidation ; peut surprendre les autres usagers. Comment faire : Un ou deux éclats rapides des feux de route, ponctuels, à distance de sécurité. Astuce examen : Mot‑clé « prévenir d’un danger » ou « signaler son approche » = bonne réponse. Erreurs fréquentes : Confondre avec un remerciement (informel) ou l’utiliser de façon prolongée.",
+      "difficulty": "medium",
+      "tags": [
+        "feux",
+        "appel lumineux"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "L’appel lumineux sert à avertir brièvement de sa présence ou d’un danger.",
+        "risks": "Usage abusif = éblouissement ou intimidation ; peut surprendre les autres usagers.",
+        "how": "Un ou deux éclats rapides des feux de route, ponctuels, à distance de sécurité.",
+        "exam_tip": "Mot‑clé « prévenir d’un danger » ou « signaler son approche » = bonne réponse.",
+        "common_errors": "Confondre avec un remerciement (informel) ou l’utiliser de façon prolongée."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Pour prévenir d’un danger"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-015",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Pourquoi l’alerte aux secours doit‑elle être rapide et précise ?",
+      "media": null,
+      "choices": [
+        "Pour compléter les statistiques",
+        "Pour obtenir les moyens adaptés au plus vite",
+        "Pour éviter la contre‑visite",
+        "Pour réduire l’assurance"
+      ],
+      "correctIndex": 1,
+      "answer": "Pour obtenir les moyens adaptés au plus vite",
+      "explanation": "Des infos exactes permettent un envoi ciblé des secours. Une alerte claire et rapide conditionne la réponse des secours. Risques : Retard de prise en charge, moyens inadaptés. Comment faire : Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes. Astuce examen : Mémotechnique : QUI/QUOI/OÙ. Erreurs fréquentes : Raccrocher trop tôt ; oublier le sens/PK sur autoroute.",
+      "difficulty": "easy",
+      "tags": [
+        "alerte",
+        "secours"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une alerte claire et rapide conditionne la réponse des secours.",
+        "risks": "Retard de prise en charge, moyens inadaptés.",
+        "how": "Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes.",
+        "exam_tip": "Mémotechnique : QUI/QUOI/OÙ.",
+        "common_errors": "Raccrocher trop tôt ; oublier le sens/PK sur autoroute."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Pour obtenir les moyens adaptés au plus vite"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-016",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Qu’est‑ce que l’aquaplanage ?",
+      "media": null,
+      "choices": [
+        "Pneu sous‑gonflé",
+        "Film d’eau entre pneu et route → perte de contrôle",
+        "Glace sous les pneus",
+        "Freinage ABS"
+      ],
+      "correctIndex": 1,
+      "answer": "Film d’eau entre pneu et route → perte de contrôle",
+      "explanation": "L’eau empêche l’adhérence, le véhicule flotte. Un film d’eau s’interpose entre pneu et route : l’adhérence chute brutalement. Risques : Perte de direction et de freinage → sortie de route. Comment faire : Réduire la vitesse, pneus en bon état (profondeur ≥ 1,6 mm), pression correcte, trajectoires douces. Astuce examen : Réponse attendue : perte de contrôle / d’adhérence. Erreurs fréquentes : Freiner brusquement, braquer fort, sous‑gonfler.",
+      "difficulty": "medium",
+      "tags": [
+        "pneus",
+        "adhérence",
+        "pluie"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Un film d’eau s’interpose entre pneu et route : l’adhérence chute brutalement.",
+        "risks": "Perte de direction et de freinage → sortie de route.",
+        "how": "Réduire la vitesse, pneus en bon état (profondeur ≥ 1,6 mm), pression correcte, trajectoires douces.",
+        "exam_tip": "Réponse attendue : perte de contrôle / d’adhérence.",
+        "common_errors": "Freiner brusquement, braquer fort, sous‑gonfler."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Film d’eau entre pneu et route → perte de contrôle"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-017",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Comment désactiver rapidement un régulateur de vitesse ?",
+      "media": null,
+      "choices": [
+        "Tourner la clé de contact",
+        "Appuyer sur frein ou embrayage",
+        "Allumer les feux de détresse",
+        "Couper la radio"
+      ],
+      "correctIndex": 1,
+      "answer": "Appuyer sur frein ou embrayage",
+      "explanation": "Un appui sur frein ou embrayage neutralise le régulateur. Appuyer sur frein ou embrayage. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "régulateur"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Appuyer sur frein ou embrayage. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Appuyer sur frein ou embrayage"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-018",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Deux éléments complémentaires efficaces pour désembuer ?",
+      "media": null,
+      "choices": [
+        "Air chaud et climatisation",
+        "Ouvrir le coffre et les vitres arrière",
+        "Couper la ventilation",
+        "Mettre les feux de route"
+      ],
+      "correctIndex": 0,
+      "answer": "Air chaud et climatisation",
+      "explanation": "Air chaud + clim accélèrent l’assèchement de l’air. Air chaud et climatisation. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "désembuage",
+        "clim"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Air chaud et climatisation. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Air chaud et climatisation"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-019",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Risque principal d’un manque d’huile moteur ?",
+      "media": null,
+      "choices": [
+        "Casse moteur",
+        "Usure des pneus",
+        "Perte de liquide de frein",
+        "Allumage de l’ABS"
+      ],
+      "correctIndex": 0,
+      "answer": "Casse moteur",
+      "explanation": "Sans lubrification, le moteur peut se détériorer gravement. L’huile lubrifie, refroidit et protège le moteur. Risques : Lubrification insuffisante ⇒ frottements, grippage, casse. Comment faire : Vérifier jauge à froid/à plat, compléter avec la viscosité adaptée si besoin. Astuce examen : Mot‑clé « casse moteur ». Erreurs fréquentes : Confondre avec liquide de frein ; rouler avec voyant rouge allumé.",
+      "difficulty": "easy",
+      "tags": [
+        "huile",
+        "moteur"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "L’huile lubrifie, refroidit et protège le moteur.",
+        "risks": "Lubrification insuffisante ⇒ frottements, grippage, casse.",
+        "how": "Vérifier jauge à froid/à plat, compléter avec la viscosité adaptée si besoin.",
+        "exam_tip": "Mot‑clé « casse moteur ».",
+        "common_errors": "Confondre avec liquide de frein ; rouler avec voyant rouge allumé."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Casse moteur"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-020",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Différence voyant orange vs voyant rouge ?",
+      "media": null,
+      "choices": [
+        "Orange = décoration ; Rouge = éclairage",
+        "Orange = info/avertissement ; Rouge = anomalie/danger",
+        "Orange = pneus ; Rouge = moteur",
+        "Aucune différence"
+      ],
+      "correctIndex": 1,
+      "answer": "Orange = info/avertissement ; Rouge = anomalie/danger",
+      "explanation": "Rouge = urgent, Orange = important/avertissement. Orange = information/avertissement ; Rouge = anomalie grave/danger immédiat. Risques : Ignorer un rouge ⇒ dégâts mécaniques/accident. Comment faire : Rouge : s’arrêter en sécurité ; Orange : diagnostiquer rapidement. Astuce examen : Retenir le couple « orange=avertissement / rouge=danger ». Erreurs fréquentes : Croire que c’est décoratif.",
+      "difficulty": "easy",
+      "tags": [
+        "voyants"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Orange = information/avertissement ; Rouge = anomalie grave/danger immédiat.",
+        "risks": "Ignorer un rouge ⇒ dégâts mécaniques/accident.",
+        "how": "Rouge : s’arrêter en sécurité ; Orange : diagnostiquer rapidement.",
+        "exam_tip": "Retenir le couple « orange=avertissement / rouge=danger ».",
+        "common_errors": "Croire que c’est décoratif."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Orange = info/avertissement ; Rouge = anomalie/danger"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-021",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Utilise‑t‑on le triangle de pré‑signalisation sur autoroute ?",
+      "media": null,
+      "choices": [
+        "Oui, systématiquement",
+        "Non",
+        "Seulement la nuit",
+        "Seulement avec gilet jaune"
+      ],
+      "correctIndex": 1,
+      "answer": "Non",
+      "explanation": "Sur autoroute, on ne va pas à pied poser le triangle (danger). Sur autoroute on ne se déplace pas à pied sur la BAU pour poser le triangle. Risques : Risque vital d’être percuté. Comment faire : Allumer feux de détresse, sortir côté passager avec gilet, gagner l’arrière‑glissière/refuge, appeler 112/borne. Astuce examen : Réponse = NON pour l’autoroute. Erreurs fréquentes : Vouloir marcher 150 m pour le poser.",
+      "difficulty": "easy",
+      "tags": [
+        "triangle",
+        "autoroute"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Sur autoroute on ne se déplace pas à pied sur la BAU pour poser le triangle.",
+        "risks": "Risque vital d’être percuté.",
+        "how": "Allumer feux de détresse, sortir côté passager avec gilet, gagner l’arrière‑glissière/refuge, appeler 112/borne.",
+        "exam_tip": "Réponse = NON pour l’autoroute.",
+        "common_errors": "Vouloir marcher 150 m pour le poser."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Non"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-022",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Un défaut d’éclairage de plaque arrière au contrôle technique :",
+      "media": null,
+      "choices": [
+        "Sans importance",
+        "Contre‑visite",
+        "Amende automatique",
+        "Immobilisation du véhicule"
+      ],
+      "correctIndex": 1,
+      "answer": "Contre‑visite",
+      "explanation": "L’éclairage de plaque fait partie des points contrôlés. L’éclairage de plaque est un élément réglementaire. Risques : Non‑conformité ⇒ contre‑visite au CT et amende possible. Comment faire : Contrôler fonctionnement/nettoyage, remplacer ampoules si nécessaire. Astuce examen : Mot « contre‑visite ». Erreurs fréquentes : Penser que c’est décoratif.",
+      "difficulty": "easy",
+      "tags": [
+        "plaque",
+        "CT"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "L’éclairage de plaque est un élément réglementaire.",
+        "risks": "Non‑conformité ⇒ contre‑visite au CT et amende possible.",
+        "how": "Contrôler fonctionnement/nettoyage, remplacer ampoules si nécessaire.",
+        "exam_tip": "Mot « contre‑visite ».",
+        "common_errors": "Penser que c’est décoratif."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Contre‑visite"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-023",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Âge généralement requis pour s’asseoir à l’avant ?",
+      "media": null,
+      "choices": [
+        "6 ans",
+        "8 ans",
+        "10 ans",
+        "12 ans"
+      ],
+      "correctIndex": 2,
+      "answer": "10 ans",
+      "explanation": "En règle générale, c’est 10 ans (sous réserve de cas particuliers). Place avant soumise à conditions (âge/taille, dispositifs de retenue adaptés). Risques : Protection insuffisante en cas de choc. Comment faire : Respecter âge/taille et dispositifs (siège, rehausseur, airbag désactivé si dos‑route devant). Astuce examen : Âge de référence couramment admis : 10 ans (selon exceptions). Erreurs fréquentes : Mettre un enfant à l’avant sans dispositif adapté.",
+      "difficulty": "easy",
+      "tags": [
+        "enfant",
+        "sécurité"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Place avant soumise à conditions (âge/taille, dispositifs de retenue adaptés).",
+        "risks": "Protection insuffisante en cas de choc.",
+        "how": "Respecter âge/taille et dispositifs (siège, rehausseur, airbag désactivé si dos‑route devant).",
+        "exam_tip": "Âge de référence couramment admis : 10 ans (selon exceptions).",
+        "common_errors": "Mettre un enfant à l’avant sans dispositif adapté."
+      },
+      "correctIndices": [
+        2
+      ],
+      "answers": [
+        "10 ans"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-024",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Quand utiliser les feux de route en croisant d’autres usagers ?",
+      "media": null,
+      "choices": [
+        "Les maintenir pour mieux voir",
+        "Les couper pour éviter l’éblouissement",
+        "Les clignoter rapidement",
+        "Les associer aux antibrouillards"
+      ],
+      "correctIndex": 1,
+      "answer": "Les couper pour éviter l’éblouissement",
+      "explanation": "Les feux de route éblouissent ; passez en croisement. Les feux de route éclairent loin mais éblouissent ; on passe en croisement en présence d’usagers. Risques : Éblouissement réciproque ⇒ perte de visibilité, accident. Comment faire : Anticiper : dès qu’on détecte un usager en face ou qu’on suit quelqu’un, repasser en croisement. Astuce examen : Si l’énoncé dit « en croisant » = couper les feux de route. Erreurs fréquentes : Laisser un délai, « clignoter » au lieu de basculer franchement.",
+      "difficulty": "easy",
+      "tags": [
+        "feux",
+        "croisement"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Les feux de route éclairent loin mais éblouissent ; on passe en croisement en présence d’usagers.",
+        "risks": "Éblouissement réciproque ⇒ perte de visibilité, accident.",
+        "how": "Anticiper : dès qu’on détecte un usager en face ou qu’on suit quelqu’un, repasser en croisement.",
+        "exam_tip": "Si l’énoncé dit « en croisant » = couper les feux de route.",
+        "common_errors": "Laisser un délai, « clignoter » au lieu de basculer franchement."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Les couper pour éviter l’éblouissement"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-025",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "À quelle fréquence vérifier la pression des pneus (usage normal) ?",
+      "media": null,
+      "choices": [
+        "Chaque semaine",
+        "Chaque mois et avant long trajet",
+        "Tous les 6 mois",
+        "Jamais avec TPMS"
+      ],
+      "correctIndex": 1,
+      "answer": "Chaque mois et avant long trajet",
+      "explanation": "Un contrôle mensuel est recommandé, plus avant longs trajets. Une bonne pression garantit adhérence, freinage et longévité. Risques : Sous‑gonflage → surchauffe, usure/éclatement ; sur‑gonflage → adhérence réduite. Comment faire : Vérifier à froid 1×/mois et avant long trajet ; se référer à l’étiquette (portière/trappe/notice). Astuce examen : « Chaque mois + avant long trajet » = formule standard. Erreurs fréquentes : Se fier uniquement au TPMS ; régler à chaud.",
+      "difficulty": "easy",
+      "tags": [
+        "pneus",
+        "pression"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une bonne pression garantit adhérence, freinage et longévité.",
+        "risks": "Sous‑gonflage → surchauffe, usure/éclatement ; sur‑gonflage → adhérence réduite.",
+        "how": "Vérifier à froid 1×/mois et avant long trajet ; se référer à l’étiquette (portière/trappe/notice).",
+        "exam_tip": "« Chaque mois + avant long trajet » = formule standard.",
+        "common_errors": "Se fier uniquement au TPMS ; régler à chaud."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Chaque mois et avant long trajet"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-026",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Peut‑on utiliser les feux de brouillard arrière par forte pluie ?",
+      "media": null,
+      "choices": [
+        "Oui",
+        "Non",
+        "Uniquement de jour",
+        "Uniquement de nuit"
+      ],
+      "correctIndex": 1,
+      "answer": "Non",
+      "explanation": "Réservés au brouillard/neige pour ne pas éblouir. Les feux de brouillard arrière sont très puissants et n’ont qu’un but : être vu par très mauvaise visibilité. Risques : Usage hors brouillard/neige ⇒ éblouissement fort, gêne, verbalisation possible. Comment faire : Allumer uniquement par brouillard dense ou chute de neige. Couper dès que la visibilité redevient suffisante. Astuce examen : Si on te parle de « forte pluie » → réponse : NON pour les feux AR (OK pour l’avant sur certains véhicules). Erreurs fréquentes : Penser qu’ils aident à mieux voir : ils servent à être vu. Les laisser allumés en file dense.",
+      "difficulty": "easy",
+      "tags": [
+        "brouillard"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Les feux de brouillard arrière sont très puissants et n’ont qu’un but : être vu par très mauvaise visibilité.",
+        "risks": "Usage hors brouillard/neige ⇒ éblouissement fort, gêne, verbalisation possible.",
+        "how": "Allumer uniquement par brouillard dense ou chute de neige. Couper dès que la visibilité redevient suffisante.",
+        "exam_tip": "Si on te parle de « forte pluie » → réponse : NON pour les feux AR (OK pour l’avant sur certains véhicules).",
+        "common_errors": "Penser qu’ils aident à mieux voir : ils servent à être vu. Les laisser allumés en file dense."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Non"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-027",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Siège enfant et Isofix :",
+      "media": null,
+      "choices": [
+        "Tous les sièges sont compatibles",
+        "Seuls les sièges compatibles Isofix peuvent être fixés sur Isofix",
+        "Isofix est interdit à l'avant",
+        "Isofix ne sert qu’aux rehausseurs"
+      ],
+      "correctIndex": 1,
+      "answer": "Seuls les sièges compatibles Isofix peuvent être fixés sur Isofix",
+      "explanation": "Toujours vérifier la compatibilité siège/voiture. Place avant soumise à conditions (âge/taille, dispositifs de retenue adaptés). Risques : Protection insuffisante en cas de choc. Comment faire : Respecter âge/taille et dispositifs (siège, rehausseur, airbag désactivé si dos‑route devant). Astuce examen : Âge de référence couramment admis : 10 ans (selon exceptions). Erreurs fréquentes : Mettre un enfant à l’avant sans dispositif adapté.",
+      "difficulty": "easy",
+      "tags": [
+        "Isofix",
+        "enfant"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Place avant soumise à conditions (âge/taille, dispositifs de retenue adaptés).",
+        "risks": "Protection insuffisante en cas de choc.",
+        "how": "Respecter âge/taille et dispositifs (siège, rehausseur, airbag désactivé si dos‑route devant).",
+        "exam_tip": "Âge de référence couramment admis : 10 ans (selon exceptions).",
+        "common_errors": "Mettre un enfant à l’avant sans dispositif adapté."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Seuls les sièges compatibles Isofix peuvent être fixés sur Isofix"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-028",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Quand peut‑on mettre fin à un appel avec les secours ?",
+      "media": null,
+      "choices": [
+        "Dès que l’adresse est donnée",
+        "Quand l’opérateur nous le dit",
+        "Quand on entend les sirènes",
+        "Après 30 secondes"
+      ],
+      "correctIndex": 1,
+      "answer": "Quand l’opérateur nous le dit",
+      "explanation": "Rester en ligne jusqu’aux consignes finales. Une alerte claire et rapide conditionne la réponse des secours. Risques : Retard de prise en charge, moyens inadaptés. Comment faire : Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes. Astuce examen : Mémotechnique : QUI/QUOI/OÙ. Erreurs fréquentes : Raccrocher trop tôt ; oublier le sens/PK sur autoroute.",
+      "difficulty": "easy",
+      "tags": [
+        "secours",
+        "appel"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une alerte claire et rapide conditionne la réponse des secours.",
+        "risks": "Retard de prise en charge, moyens inadaptés.",
+        "how": "Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes.",
+        "exam_tip": "Mémotechnique : QUI/QUOI/OÙ.",
+        "common_errors": "Raccrocher trop tôt ; oublier le sens/PK sur autoroute."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Quand l’opérateur nous le dit"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-029",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Un appel lumineux sert surtout à…",
+      "media": null,
+      "choices": [
+        "Économiser le klaxon",
+        "Avertir de son approche ou d’un danger",
+        "Signaler une panne d’ABS",
+        "Activer les feux de position"
+      ],
+      "correctIndex": 1,
+      "answer": "Avertir de son approche ou d’un danger",
+      "explanation": "Le but est informatif et sécuritaire. L’appel lumineux sert à avertir brièvement de sa présence ou d’un danger. Risques : Usage abusif = éblouissement ou intimidation ; peut surprendre les autres usagers. Comment faire : Un ou deux éclats rapides des feux de route, ponctuels, à distance de sécurité. Astuce examen : Mot‑clé « prévenir d’un danger » ou « signaler son approche » = bonne réponse. Erreurs fréquentes : Confondre avec un remerciement (informel) ou l’utiliser de façon prolongée.",
+      "difficulty": "easy",
+      "tags": [
+        "feux",
+        "sécurité"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "L’appel lumineux sert à avertir brièvement de sa présence ou d’un danger.",
+        "risks": "Usage abusif = éblouissement ou intimidation ; peut surprendre les autres usagers.",
+        "how": "Un ou deux éclats rapides des feux de route, ponctuels, à distance de sécurité.",
+        "exam_tip": "Mot‑clé « prévenir d’un danger » ou « signaler son approche » = bonne réponse.",
+        "common_errors": "Confondre avec un remerciement (informel) ou l’utiliser de façon prolongée."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Avertir de son approche ou d’un danger"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-030",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Aquaplanage : principale conséquence ?",
+      "media": null,
+      "choices": [
+        "Meilleure adhérence",
+        "Perte de contrôle possible",
+        "Freinage plus court",
+        "Consommation réduite"
+      ],
+      "correctIndex": 1,
+      "answer": "Perte de contrôle possible",
+      "explanation": "Le pneu flotte, l’adhérence chute. Un film d’eau s’interpose entre pneu et route : l’adhérence chute brutalement. Risques : Perte de direction et de freinage → sortie de route. Comment faire : Réduire la vitesse, pneus en bon état (profondeur ≥ 1,6 mm), pression correcte, trajectoires douces. Astuce examen : Réponse attendue : perte de contrôle / d’adhérence. Erreurs fréquentes : Freiner brusquement, braquer fort, sous‑gonfler.",
+      "difficulty": "easy",
+      "tags": [
+        "pluie",
+        "adhérence"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Un film d’eau s’interpose entre pneu et route : l’adhérence chute brutalement.",
+        "risks": "Perte de direction et de freinage → sortie de route.",
+        "how": "Réduire la vitesse, pneus en bon état (profondeur ≥ 1,6 mm), pression correcte, trajectoires douces.",
+        "exam_tip": "Réponse attendue : perte de contrôle / d’adhérence.",
+        "common_errors": "Freiner brusquement, braquer fort, sous‑gonfler."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Perte de contrôle possible"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-001",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Comment et pourquoi protéger une zone de danger sur un accident ?",
+      "media": null,
+      "choices": [
+        "En délimitant largement pour éviter sur‑accident",
+        "En se stationnant au milieu de la chaussée",
+        "En éteignant ses feux la nuit",
+        "En restant à proximité immédiate du trafic"
+      ],
+      "correctIndex": 0,
+      "answer": "En délimitant largement pour éviter sur‑accident",
+      "explanation": "On sécurise la zone pour protéger victimes et intervenants. On sécurise d’abord la zone pour éviter le sur‑accident. Risques : Nouvel accident impliquant témoins/victimes/secouristes. Comment faire : Stationner en amont si possible, feux de détresse, triangle hors autoroute à ~30 m, baliser largement. Astuce examen : Priorité : PROTÉGER → ALERTER → SECOURIR. Erreurs fréquentes : Se précipiter vers la victime sans sécuriser.",
+      "difficulty": "medium",
+      "tags": [
+        "protéger",
+        "accident"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "On sécurise d’abord la zone pour éviter le sur‑accident.",
+        "risks": "Nouvel accident impliquant témoins/victimes/secouristes.",
+        "how": "Stationner en amont si possible, feux de détresse, triangle hors autoroute à ~30 m, baliser largement.",
+        "exam_tip": "Priorité : PROTÉGER → ALERTER → SECOURIR.",
+        "common_errors": "Se précipiter vers la victime sans sécuriser."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "En délimitant largement pour éviter sur‑accident"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-002",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Signal d’alerte SAIP : que faire ?",
+      "media": null,
+      "choices": [
+        "Se mettre en sécurité et s’informer des autorités",
+        "Sortir filmer pour les réseaux sociaux",
+        "Appeler ses amis pour confirmer",
+        "Se rassembler sur une place publique"
+      ],
+      "correctIndex": 0,
+      "answer": "Se mettre en sécurité et s’informer des autorités",
+      "explanation": "On se met à l’abri, on s’informe, on respecte les consignes. Le SAIP alerte d’un danger majeur : on s’abrite et on s’informe. Risques : S’exposer inutilement à un danger en sortant/filmant. Comment faire : Se confiner, couper ventilations si demandé, écouter consignes officielles (radio/app/appli). Astuce examen : Différencier alerte (3 cycles) / fin d’alerte (son continu). Erreurs fréquentes : Aller voir dehors, partager des rumeurs.",
+      "difficulty": "hard",
+      "tags": [
+        "SAIP",
+        "alerte"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le SAIP alerte d’un danger majeur : on s’abrite et on s’informe.",
+        "risks": "S’exposer inutilement à un danger en sortant/filmant.",
+        "how": "Se confiner, couper ventilations si demandé, écouter consignes officielles (radio/app/appli).",
+        "exam_tip": "Différencier alerte (3 cycles) / fin d’alerte (son continu).",
+        "common_errors": "Aller voir dehors, partager des rumeurs."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Se mettre en sécurité et s’informer des autorités"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-003",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Composition du signal SAIP par sirènes :",
+      "media": null,
+      "choices": [
+        "Un seul son continu",
+        "SNA en 3 cycles + signal de fin continu",
+        "Alternance 10 cycles rapides",
+        "Bip court toutes les minutes"
+      ],
+      "correctIndex": 1,
+      "answer": "SNA en 3 cycles + signal de fin continu",
+      "explanation": "Deux codes : alerte (3 cycles) et fin d’alerte (continu). SNA en 3 cycles + signal de fin continu. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "hard",
+      "tags": [
+        "SAIP"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "SNA en 3 cycles + signal de fin continu. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "SNA en 3 cycles + signal de fin continu"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-004",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Sur autoroute, comment localiser précisément un accident par téléphone ?",
+      "media": null,
+      "choices": [
+        "Nom de la ville uniquement",
+        "N° d’autoroute, sens, point kilométrique",
+        "Couleur des glissières",
+        "Nom du dernier péage passé il y a 50 km"
+      ],
+      "correctIndex": 1,
+      "answer": "N° d’autoroute, sens, point kilométrique",
+      "explanation": "Ces 3 éléments situent exactement votre position. N° d’autoroute, sens, point kilométrique. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "autoroute",
+        "localisation"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "N° d’autoroute, sens, point kilométrique. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "N° d’autoroute, sens, point kilométrique"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-005",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Comment vérifier la respiration d’une victime ?",
+      "media": null,
+      "choices": [
+        "Regarder ventre/poitrine et sentir l’air expiré",
+        "Secouer fortement la victime",
+        "Compter le pouls",
+        "Mesurer la température"
+      ],
+      "correctIndex": 0,
+      "answer": "Regarder ventre/poitrine et sentir l’air expiré",
+      "explanation": "Observer les mouvements respiratoires et sentir l’air. On vérifie la respiration en regardant, écoutant et sentant. Risques : Mauvaise évaluation ⇒ geste inadapté (PLS/RCP). Comment faire : Découvrir thorax, apprécier mouvements, mettre sa joue près de la bouche/nez 10 s. Astuce examen : Ne pas « chercher un pouls » : non fiable pour le grand public. Erreurs fréquentes : Secouer fort ; perdre du temps.",
+      "difficulty": "easy",
+      "tags": [
+        "respiration"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "On vérifie la respiration en regardant, écoutant et sentant.",
+        "risks": "Mauvaise évaluation ⇒ geste inadapté (PLS/RCP).",
+        "how": "Découvrir thorax, apprécier mouvements, mettre sa joue près de la bouche/nez 10 s.",
+        "exam_tip": "Ne pas « chercher un pouls » : non fiable pour le grand public.",
+        "common_errors": "Secouer fort ; perdre du temps."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Regarder ventre/poitrine et sentir l’air expiré"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-006",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Qu’est‑ce qu’une perte de connaissance ?",
+      "media": null,
+      "choices": [
+        "La victime ne répond pas mais respire",
+        "La victime crie et pleure",
+        "La victime ne respire pas",
+        "La victime a mal au bras"
+      ],
+      "correctIndex": 0,
+      "answer": "La victime ne répond pas mais respire",
+      "explanation": "C’est une inconscience avec respiration conservée. Perte de connaissance = inconsciente mais respire. Risques : Risque d’étouffement par chute de la langue/vomissements. Comment faire : PLS, alerter, surveiller. Astuce examen : Différencier de l’arrêt cardiaque (ne respire pas). Erreurs fréquentes : Mettre de l’eau à boire.",
+      "difficulty": "easy",
+      "tags": [
+        "conscience"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Perte de connaissance = inconsciente mais respire.",
+        "risks": "Risque d’étouffement par chute de la langue/vomissements.",
+        "how": "PLS, alerter, surveiller.",
+        "exam_tip": "Différencier de l’arrêt cardiaque (ne respire pas).",
+        "common_errors": "Mettre de l’eau à boire."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "La victime ne répond pas mais respire"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-007",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Triangle de présignalisation hors autoroute : où le placer ?",
+      "media": null,
+      "choices": [
+        "À ~30 m ou avant un virage/sommet",
+        "Juste contre le pare‑chocs",
+        "À 100 m minimum",
+        "Il ne sert à rien"
+      ],
+      "correctIndex": 0,
+      "answer": "À ~30 m ou avant un virage/sommet",
+      "explanation": "On avertit en amont sans se mettre en danger. À ~30 m ou avant un virage/sommet. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "triangle",
+        "sécurité"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "À ~30 m ou avant un virage/sommet. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "À ~30 m ou avant un virage/sommet"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-008",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Avant de quitter le véhicule en cas de panne/accident, quel équipement porter ?",
+      "media": null,
+      "choices": [
+        "Gilet de haute visibilité",
+        "Casque de moto",
+        "Lunettes de soleil",
+        "Tongs"
+      ],
+      "correctIndex": 0,
+      "answer": "Gilet de haute visibilité",
+      "explanation": "Le gilet doit être enfilé avant de sortir. Le gilet haute visibilité augmente la détectabilité dès la sortie du véhicule. Risques : Être heurté par un usager qui ne vous voit pas. Comment faire : Enfiler le gilet AVANT d’ouvrir la porte. Astuce examen : Équipement obligatoire à bord et à portée. Erreurs fréquentes : Sortir sans gilet puis le mettre dehors.",
+      "difficulty": "easy",
+      "tags": [
+        "gilet"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le gilet haute visibilité augmente la détectabilité dès la sortie du véhicule.",
+        "risks": "Être heurté par un usager qui ne vous voit pas.",
+        "how": "Enfiler le gilet AVANT d’ouvrir la porte.",
+        "exam_tip": "Équipement obligatoire à bord et à portée.",
+        "common_errors": "Sortir sans gilet puis le mettre dehors."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Gilet de haute visibilité"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-009",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Pourquoi l’alerte aux secours doit‑elle être rapide et précise ?",
+      "media": null,
+      "choices": [
+        "Pour mobiliser les moyens adaptés rapidement",
+        "Pour payer moins d’assurance",
+        "Pour éviter une amende",
+        "Pour réduire les embouteillages"
+      ],
+      "correctIndex": 0,
+      "answer": "Pour mobiliser les moyens adaptés rapidement",
+      "explanation": "La qualité de l’alerte conditionne l’intervention. Une alerte claire et rapide conditionne la réponse des secours. Risques : Retard de prise en charge, moyens inadaptés. Comment faire : Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes. Astuce examen : Mémotechnique : QUI/QUOI/OÙ. Erreurs fréquentes : Raccrocher trop tôt ; oublier le sens/PK sur autoroute.",
+      "difficulty": "medium",
+      "tags": [
+        "alerte"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une alerte claire et rapide conditionne la réponse des secours.",
+        "risks": "Retard de prise en charge, moyens inadaptés.",
+        "how": "Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes.",
+        "exam_tip": "Mémotechnique : QUI/QUOI/OÙ.",
+        "common_errors": "Raccrocher trop tôt ; oublier le sens/PK sur autoroute."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Pour mobiliser les moyens adaptés rapidement"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-010",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Numéros d’urgence en France/UE :",
+      "media": null,
+      "choices": [
+        "18, 15, 112",
+        "113, 114, 119",
+        "3615, 3900, 118218",
+        "17, 118, 119"
+      ],
+      "correctIndex": 0,
+      "answer": "18, 15, 112",
+      "explanation": "18=Pompiers ; 15=SAMU ; 112=UE. 18, 15, 112. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "numéros"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "18, 15, 112. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "18, 15, 112"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-011",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Que faire avec une victime inconsciente qui respire ?",
+      "media": null,
+      "choices": [
+        "PLS, alerter, surveiller la respiration",
+        "La redresser et lui donner à boire",
+        "La couvrir entièrement de couvertures",
+        "La laisser sur le dos"
+      ],
+      "correctIndex": 0,
+      "answer": "PLS, alerter, surveiller la respiration",
+      "explanation": "PLS = Position Latérale de Sécurité. PLS, alerter, surveiller la respiration. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "PLS"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "PLS, alerter, surveiller la respiration. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "PLS, alerter, surveiller la respiration"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-012",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Comment arrêter une hémorragie ?",
+      "media": null,
+      "choices": [
+        "Appuyer fortement sur la plaie avec tissu propre",
+        "Tremper la plaie dans l’eau",
+        "Poser de la glace",
+        "Immobiliser le membre sans pression"
+      ],
+      "correctIndex": 0,
+      "answer": "Appuyer fortement sur la plaie avec tissu propre",
+      "explanation": "Compression forte et directe sur la plaie. Appuyer fortement sur la plaie avec tissu propre. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "hémorragie"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Appuyer fortement sur la plaie avec tissu propre. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Appuyer fortement sur la plaie avec tissu propre"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-013",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Dans quel cas mettre une victime en PLS ?",
+      "media": null,
+      "choices": [
+        "Si elle est inconsciente et respire",
+        "Si elle saigne abondamment",
+        "Si elle a mal au poignet",
+        "Si elle est consciente et parle"
+      ],
+      "correctIndex": 0,
+      "answer": "Si elle est inconsciente et respire",
+      "explanation": "PLS uniquement si inconsciente respirant. Si elle est inconsciente et respire. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "PLS",
+        "inconscience"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Si elle est inconsciente et respire. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Si elle est inconsciente et respire"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-014",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Équipements à porter avant de sortir d’un véhicule accidenté ?",
+      "media": null,
+      "choices": [
+        "Gilet de haute visibilité",
+        "Cape de pluie",
+        "Gants de ski",
+        "Masque de plongée"
+      ],
+      "correctIndex": 0,
+      "answer": "Gilet de haute visibilité",
+      "explanation": "Le gilet vous rend visible. Le gilet haute visibilité augmente la détectabilité dès la sortie du véhicule. Risques : Être heurté par un usager qui ne vous voit pas. Comment faire : Enfiler le gilet AVANT d’ouvrir la porte. Astuce examen : Équipement obligatoire à bord et à portée. Erreurs fréquentes : Sortir sans gilet puis le mettre dehors.",
+      "difficulty": "easy",
+      "tags": [
+        "gilet"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le gilet haute visibilité augmente la détectabilité dès la sortie du véhicule.",
+        "risks": "Être heurté par un usager qui ne vous voit pas.",
+        "how": "Enfiler le gilet AVANT d’ouvrir la porte.",
+        "exam_tip": "Équipement obligatoire à bord et à portée.",
+        "common_errors": "Sortir sans gilet puis le mettre dehors."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Gilet de haute visibilité"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-015",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Quand peut‑on déplacer une victime ?",
+      "media": null,
+      "choices": [
+        "En présence d’un danger réel, immédiat et non contrôlable",
+        "Pour la mettre au soleil",
+        "Pour la rapprocher de sa voiture",
+        "Dès que les secours sont alertés"
+      ],
+      "correctIndex": 0,
+      "answer": "En présence d’un danger réel, immédiat et non contrôlable",
+      "explanation": "Le déplacement reste exceptionnel et justifié par le danger. On ne déplace qu’en cas de danger immédiat non maîtrisable. Risques : Aggraver des lésions en déplaçant inutilement. Comment faire : Dégagement d’urgence par traction des vêtements/épaules si menace vitale (feu, explosion…). Astuce examen : Mot‑clé « réel, immédiat, non contrôlable ». Erreurs fréquentes : Déplacer pour le confort.",
+      "difficulty": "medium",
+      "tags": [
+        "dégagement d’urgence"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "On ne déplace qu’en cas de danger immédiat non maîtrisable.",
+        "risks": "Aggraver des lésions en déplaçant inutilement.",
+        "how": "Dégagement d’urgence par traction des vêtements/épaules si menace vitale (feu, explosion…).",
+        "exam_tip": "Mot‑clé « réel, immédiat, non contrôlable ».",
+        "common_errors": "Déplacer pour le confort."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "En présence d’un danger réel, immédiat et non contrôlable"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-016",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Pourquoi rester en ligne jusqu’à autorisation lors d’un appel aux secours ?",
+      "media": null,
+      "choices": [
+        "Pour être guidé jusqu’à l’arrivée des secours",
+        "Pour discuter de la météo",
+        "Pour recharger son téléphone",
+        "Pour éviter une amende"
+      ],
+      "correctIndex": 0,
+      "answer": "Pour être guidé jusqu’à l’arrivée des secours",
+      "explanation": "Le régulateur peut donner des consignes vitales. Une alerte claire et rapide conditionne la réponse des secours. Risques : Retard de prise en charge, moyens inadaptés. Comment faire : Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes. Astuce examen : Mémotechnique : QUI/QUOI/OÙ. Erreurs fréquentes : Raccrocher trop tôt ; oublier le sens/PK sur autoroute.",
+      "difficulty": "easy",
+      "tags": [
+        "appel",
+        "secours"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une alerte claire et rapide conditionne la réponse des secours.",
+        "risks": "Retard de prise en charge, moyens inadaptés.",
+        "how": "Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes.",
+        "exam_tip": "Mémotechnique : QUI/QUOI/OÙ.",
+        "common_errors": "Raccrocher trop tôt ; oublier le sens/PK sur autoroute."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Pour être guidé jusqu’à l’arrivée des secours"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-017",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Pourquoi débuter immédiatement une RCP sur un arrêt cardiaque ?",
+      "media": null,
+      "choices": [
+        "Pour préserver le cerveau",
+        "Pour calmer la foule",
+        "Pour faire baisser la tension",
+        "Pour réchauffer la victime"
+      ],
+      "correctIndex": 0,
+      "answer": "Pour préserver le cerveau",
+      "explanation": "Le cerveau souffre dès les premières minutes. Pour préserver le cerveau. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "RCP",
+        "cardiaque"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Pour préserver le cerveau. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Pour préserver le cerveau"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-018",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Signes d’un arrêt cardiaque :",
+      "media": null,
+      "choices": [
+        "Ne répond pas, ne réagit pas, ne respire pas (ou anormalement)",
+        "Parle et respire vite",
+        "A mal à la jambe",
+        "A de la fièvre"
+      ],
+      "correctIndex": 0,
+      "answer": "Ne répond pas, ne réagit pas, ne respire pas (ou anormalement)",
+      "explanation": "Ce sont les critères principaux d’arrêt cardiaque. Ne répond pas, ne réagit pas, ne respire pas (ou anormalement). Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "cardiaque"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Ne répond pas, ne réagit pas, ne respire pas (ou anormalement). Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Ne répond pas, ne réagit pas, ne respire pas (ou anormalement)"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-019",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Qu’est‑ce qu’un arrêt cardiaque ?",
+      "media": null,
+      "choices": [
+        "Le cœur ne fonctionne plus ou anarchiquement",
+        "La tension est trop haute",
+        "Une fracture du bras",
+        "Un malaise vagal"
+      ],
+      "correctIndex": 0,
+      "answer": "Le cœur ne fonctionne plus ou anarchiquement",
+      "explanation": "Le cœur n’assure plus une circulation efficace. Le cœur ne fonctionne plus ou anarchiquement. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "cardiaque"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Le cœur ne fonctionne plus ou anarchiquement. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Le cœur ne fonctionne plus ou anarchiquement"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-020",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "DAE sur une victime non en arrêt cardiaque : risque ?",
+      "media": null,
+      "choices": [
+        "Aucun : l’appareil n’enverra pas de choc",
+        "Élevé : choc automatique",
+        "Risque de brûlure certain",
+        "Perte de mémoire"
+      ],
+      "correctIndex": 0,
+      "answer": "Aucun : l’appareil n’enverra pas de choc",
+      "explanation": "Le DAE analyse le rythme et ne choque que si indiqué. Aucun : l’appareil n’enverra pas de choc. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "DAE"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Aucun : l’appareil n’enverra pas de choc. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Aucun : l’appareil n’enverra pas de choc"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-021",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Âge minimal pour une formation aux premiers secours :",
+      "media": null,
+      "choices": [
+        "6 ans",
+        "8 ans",
+        "10 ans",
+        "14 ans"
+      ],
+      "correctIndex": 2,
+      "answer": "10 ans",
+      "explanation": "La formation est possible dès 10 ans. Une initiation aux gestes de secours est accessible tôt. Risques : Ignorance des bons gestes en situation réelle. Comment faire : Se former (associations, écoles) ; réviser périodiquement. Astuce examen : Âge fréquemment admis : 10 ans. Erreurs fréquentes : Penser que c’est réservé aux adultes.",
+      "difficulty": "easy",
+      "tags": [
+        "formation"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une initiation aux gestes de secours est accessible tôt.",
+        "risks": "Ignorance des bons gestes en situation réelle.",
+        "how": "Se former (associations, écoles) ; réviser périodiquement.",
+        "exam_tip": "Âge fréquemment admis : 10 ans.",
+        "common_errors": "Penser que c’est réservé aux adultes."
+      },
+      "correctIndices": [
+        2
+      ],
+      "answers": [
+        "10 ans"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-022",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Informations clés à transmettre aux secours :",
+      "media": null,
+      "choices": [
+        "Numéro appelant, nature du problème, localisation précise",
+        "Marque de la voiture, couleur des vêtements, météo",
+        "Âge exact des témoins, plaque d’immatriculation, date",
+        "Programme TV en cours"
+      ],
+      "correctIndex": 0,
+      "answer": "Numéro appelant, nature du problème, localisation précise",
+      "explanation": "Ces trois éléments cadrent l’intervention. Une alerte claire et rapide conditionne la réponse des secours. Risques : Retard de prise en charge, moyens inadaptés. Comment faire : Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes. Astuce examen : Mémotechnique : QUI/QUOI/OÙ. Erreurs fréquentes : Raccrocher trop tôt ; oublier le sens/PK sur autoroute.",
+      "difficulty": "medium",
+      "tags": [
+        "alerte",
+        "secours"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une alerte claire et rapide conditionne la réponse des secours.",
+        "risks": "Retard de prise en charge, moyens inadaptés.",
+        "how": "Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes.",
+        "exam_tip": "Mémotechnique : QUI/QUOI/OÙ.",
+        "common_errors": "Raccrocher trop tôt ; oublier le sens/PK sur autoroute."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Numéro appelant, nature du problème, localisation précise"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "PS-023",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "mcq",
+      "question": "Alerte des secours : quels moyens ?",
+      "media": null,
+      "choices": [
+        "Téléphone portable, fixe ou borne d’appel d’urgence",
+        "Réseaux sociaux uniquement",
+        "Courriel",
+        "Message papier"
+      ],
+      "correctIndex": 0,
+      "answer": "Téléphone portable, fixe ou borne d’appel d’urgence",
+      "explanation": "Utiliser tout moyen de téléphonie disponible. Une alerte claire et rapide conditionne la réponse des secours. Risques : Retard de prise en charge, moyens inadaptés. Comment faire : Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes. Astuce examen : Mémotechnique : QUI/QUOI/OÙ. Erreurs fréquentes : Raccrocher trop tôt ; oublier le sens/PK sur autoroute.",
+      "difficulty": "easy",
+      "tags": [
+        "alerte"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une alerte claire et rapide conditionne la réponse des secours.",
+        "risks": "Retard de prise en charge, moyens inadaptés.",
+        "how": "Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes.",
+        "exam_tip": "Mémotechnique : QUI/QUOI/OÙ.",
+        "common_errors": "Raccrocher trop tôt ; oublier le sens/PK sur autoroute."
+      },
+      "correctIndices": [
+        0
+      ],
+      "answers": [
+        "Téléphone portable, fixe ou borne d’appel d’urgence"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-031",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Utilise-t-on le triangle de pré-signalisation sur autoroute ?",
+      "media": null,
+      "choices": [
+        "Oui",
+        "Non"
+      ],
+      "correctIndex": 1,
+      "answer": "Non",
+      "explanation": "Non, pour des raisons de sécurité (on ne marche pas sur la bande d'arrêt d'urgence). Non. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "oui-non"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Non. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Non"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-032",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "mcq",
+      "question": "Peut-on utiliser les feux de brouillard arrière par forte pluie ?",
+      "media": null,
+      "choices": [
+        "Oui",
+        "Non"
+      ],
+      "correctIndex": 1,
+      "answer": "Non",
+      "explanation": "Non, uniquement par brouillard et chute de neige pour ne pas éblouir. Non. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "oui-non"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Non. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "correctIndices": [
+        1
+      ],
+      "answers": [
+        "Non"
+      ],
+      "answerKind": "single"
+    },
+    {
+      "id": "QSER-MSQ-001",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "msq",
+      "question": "Quels éléments améliorent efficacement le désembuage ?",
+      "media": null,
+      "choices": [
+        "Air chaud",
+        "Climatisation",
+        "Augmenter la vitesse de ventilation",
+        "Ouvrir le coffre",
+        "Mettre les feux de route"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "answer": "Air chaud ; Climatisation ; Augmenter la vitesse de ventilation",
+      "explanation": "Air chaud + clim + vitesse de ventilation accélèrent l’assèchement de l’air. Air chaud; Climatisation; Augmenter la vitesse de ventilation. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "désembuage",
+        "msq"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Air chaud; Climatisation; Augmenter la vitesse de ventilation. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "answers": [
+        "Air chaud",
+        "Climatisation",
+        "Augmenter la vitesse de ventilation"
+      ],
+      "answerKind": "multiple"
+    },
+    {
+      "id": "QSER-MSQ-002",
+      "theme": "qser",
+      "themeLabel": "Questions de sécurité routière",
+      "category": "QSER",
+      "type": "msq",
+      "question": "Les informations indispensables à transmettre aux secours sont :",
+      "media": null,
+      "choices": [
+        "Votre numéro de téléphone",
+        "La nature du problème",
+        "La localisation précise",
+        "La couleur de votre véhicule"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "answer": "Votre numéro de téléphone ; La nature du problème ; La localisation précise",
+      "explanation": "Ces trois éléments structurent la prise en charge. Une alerte claire et rapide conditionne la réponse des secours. Risques : Retard de prise en charge, moyens inadaptés. Comment faire : Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes. Astuce examen : Mémotechnique : QUI/QUOI/OÙ. Erreurs fréquentes : Raccrocher trop tôt ; oublier le sens/PK sur autoroute.",
+      "difficulty": "easy",
+      "tags": [
+        "secours",
+        "msq"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "Une alerte claire et rapide conditionne la réponse des secours.",
+        "risks": "Retard de prise en charge, moyens inadaptés.",
+        "how": "Donner : n° appelant, nature du problème, localisation précise ; rester en ligne jusqu’aux consignes.",
+        "exam_tip": "Mémotechnique : QUI/QUOI/OÙ.",
+        "common_errors": "Raccrocher trop tôt ; oublier le sens/PK sur autoroute."
+      },
+      "answers": [
+        "Votre numéro de téléphone",
+        "La nature du problème",
+        "La localisation précise"
+      ],
+      "answerKind": "multiple"
+    },
+    {
+      "id": "Premiers secours-MSQ-001",
+      "theme": "ps",
+      "themeLabel": "Premiers secours",
+      "category": "Premiers secours",
+      "type": "msq",
+      "question": "Face à une victime inconsciente qui respire, les bonnes actions sont :",
+      "media": null,
+      "choices": [
+        "La placer en PLS",
+        "Alerter les secours",
+        "Surveiller la respiration",
+        "La faire boire de l’eau"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "answer": "La placer en PLS ; Alerter les secours ; Surveiller la respiration",
+      "explanation": "PLS + alerte + surveillance en attendant l’arrivée des secours. La placer en PLS; Alerter les secours; Surveiller la respiration. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "easy",
+      "tags": [
+        "PLS",
+        "msq"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": null,
+        "steps": null,
+        "safety": null
+      },
+      "proExplanation": {
+        "principle": "La placer en PLS; Alerter les secours; Surveiller la respiration. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      },
+      "answers": [
+        "La placer en PLS",
+        "Alerter les secours",
+        "Surveiller la respiration"
+      ],
+      "answerKind": "multiple"
+    },
+    {
+      "id": "VI-ACT-001",
+      "theme": "vi",
+      "themeLabel": "Vérifications intérieures",
+      "category": "VI",
+      "type": "action",
+      "question": "Régler la hauteur des feux (procédure).",
+      "media": null,
+      "choices": null,
+      "correctIndex": null,
+      "answer": "Utiliser la molette de réglage des projecteurs pour adapter la hauteur en fonction de la charge.",
+      "explanation": "Adapter la hauteur des projecteurs à la charge assure éclairage optimal sans éblouir. Risques : Faisceau trop haut ⇒ éblouissement ; trop bas ⇒ portée réduite. Comment faire : Utiliser la molette de correcteur de site selon charge (0 à 3) ; vérifier sur mur/terrain plat. Astuce examen : Mots clés « ne pas éblouir » et « adapter à la charge ». Erreurs fréquentes : Confondre avec puissance d’ampoule ; oublier de remettre sur 0 à vide.",
+      "difficulty": "medium",
+      "tags": [
+        "feux",
+        "réglage"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": "interieur",
+        "steps": [
+          "Mettre le contact",
+          "Repérer la commande de réglage des feux",
+          "Positionner selon charge (0, 1, 2…)",
+          "Contrôler qu’on n’éblouit pas"
+        ],
+        "safety": "Stationner face à un mur ou sur terrain plat pour vérifier le faisceau. Toujours éviter toute manipulation qui détourne l’attention en roulant.",
+        "stepsDetailed": [
+          "Pré‑requis : véhicule immobilisé en sécurité, frein de parking serré.",
+          "Étape 1. Mettre le contact.",
+          "Étape 2. Repérer la commande de réglage des feux.",
+          "Étape 3. Positionner selon charge (0, 1, 2…).",
+          "Étape 4. Contrôler qu’on n’éblouit pas.",
+          "Contrôle final : vérifier le résultat (visibilité/indicateur) et remettre les réglages par défaut si nécessaire."
+        ]
+      },
+      "proExplanation": {
+        "principle": "Adapter la hauteur des projecteurs à la charge assure éclairage optimal sans éblouir.",
+        "risks": "Faisceau trop haut ⇒ éblouissement ; trop bas ⇒ portée réduite.",
+        "how": "Utiliser la molette de correcteur de site selon charge (0 à 3) ; vérifier sur mur/terrain plat.",
+        "exam_tip": "Mots clés « ne pas éblouir » et « adapter à la charge ».",
+        "common_errors": "Confondre avec puissance d’ampoule ; oublier de remettre sur 0 à vide."
+      }
+    },
+    {
+      "id": "VI-ACT-002",
+      "theme": "vi",
+      "themeLabel": "Vérifications intérieures",
+      "category": "VI",
+      "type": "action",
+      "question": "Activer la position « nuit » du rétroviseur intérieur (procédure).",
+      "media": null,
+      "choices": null,
+      "correctIndex": null,
+      "answer": "Basculer le levier/commande du rétroviseur ou vérifier l’activation auto si présent.",
+      "explanation": "La position « nuit » (ou miroir électrochrome) réduit l’éblouissement arrière. Risques : Éblouissement = fatigue visuelle, réactions tardives. Comment faire : Bascule manuelle (petit levier) ou automatique selon version. Astuce examen : Mot‑clé « ne pas être ébloui par le suiveur ». Erreurs fréquentes : Croire que ça « éclaire mieux » ou active une caméra.",
+      "difficulty": "medium",
+      "tags": [
+        "rétroviseur"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": "interieur",
+        "steps": [
+          "Identifier le levier sous le miroir",
+          "Basculer vers la position nuit",
+          "Revenir en position jour après usage"
+        ],
+        "safety": "Ne pas manipuler en conduite si cela vous distrait. Toujours éviter toute manipulation qui détourne l’attention en roulant.",
+        "stepsDetailed": [
+          "Pré‑requis : véhicule immobilisé en sécurité, frein de parking serré.",
+          "Étape 1. Identifier le levier sous le miroir.",
+          "Étape 2. Basculer vers la position nuit.",
+          "Étape 3. Revenir en position jour après usage.",
+          "Contrôle final : vérifier le résultat (visibilité/indicateur) et remettre les réglages par défaut si nécessaire."
+        ]
+      },
+      "proExplanation": {
+        "principle": "La position « nuit » (ou miroir électrochrome) réduit l’éblouissement arrière.",
+        "risks": "Éblouissement = fatigue visuelle, réactions tardives.",
+        "how": "Bascule manuelle (petit levier) ou automatique selon version.",
+        "exam_tip": "Mot‑clé « ne pas être ébloui par le suiveur ».",
+        "common_errors": "Croire que ça « éclaire mieux » ou active une caméra."
+      }
+    },
+    {
+      "id": "VI-ACT-003",
+      "theme": "vi",
+      "themeLabel": "Vérifications intérieures",
+      "category": "VI",
+      "type": "action",
+      "question": "Désembuer le pare-brise efficacement (procédure).",
+      "media": null,
+      "choices": null,
+      "correctIndex": null,
+      "answer": "Combiner air chaud, climatisation et ventilation dirigée vers le pare-brise.",
+      "explanation": "Combiner air chaud, climatisation et ventilation dirigée vers le pare-brise.. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "désembuage",
+        "clim"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": "interieur",
+        "steps": [
+          "Orienter le flux vers pare-brise",
+          "Activer l’air chaud",
+          "Activer la climatisation",
+          "Augmenter la vitesse de ventilation"
+        ],
+        "safety": "Garder une visibilité suffisante avant de repartir. Toujours éviter toute manipulation qui détourne l’attention en roulant.",
+        "stepsDetailed": [
+          "Pré‑requis : véhicule immobilisé en sécurité, frein de parking serré.",
+          "Étape 1. Orienter le flux vers pare-brise.",
+          "Étape 2. Activer l’air chaud.",
+          "Étape 3. Activer la climatisation.",
+          "Étape 4. Augmenter la vitesse de ventilation.",
+          "Contrôle final : vérifier le résultat (visibilité/indicateur) et remettre les réglages par défaut si nécessaire."
+        ]
+      },
+      "proExplanation": {
+        "principle": "Combiner air chaud, climatisation et ventilation dirigée vers le pare-brise.. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      }
+    },
+    {
+      "id": "VE-ACT-001",
+      "theme": "ve",
+      "themeLabel": "Vérifications extérieures",
+      "category": "VE",
+      "type": "action",
+      "question": "Contrôler les feux de croisement (procédure).",
+      "media": null,
+      "choices": null,
+      "correctIndex": null,
+      "answer": "Allumer les feux de croisement et vérifier l’état/propreté et le fonctionnement des deux optiques.",
+      "explanation": "Les feux de route éclairent loin mais éblouissent ; on passe en croisement en présence d’usagers. Risques : Éblouissement réciproque ⇒ perte de visibilité, accident. Comment faire : Anticiper : dès qu’on détecte un usager en face ou qu’on suit quelqu’un, repasser en croisement. Astuce examen : Si l’énoncé dit « en croisant » = couper les feux de route. Erreurs fréquentes : Laisser un délai, « clignoter » au lieu de basculer franchement.",
+      "difficulty": "medium",
+      "tags": [
+        "feux",
+        "croisement"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": "exterieur",
+        "steps": [
+          "Mettre le contact",
+          "Allumer feux de croisement",
+          "Contrôler visuellement gauche/droite",
+          "Nettoyer si nécessaire"
+        ],
+        "safety": "Couper le moteur dans un lieu sûr ; ne pas se placer sur chaussée. Toujours éviter toute manipulation qui détourne l’attention en roulant.",
+        "stepsDetailed": [
+          "Pré‑requis : véhicule immobilisé en sécurité, frein de parking serré.",
+          "Étape 1. Mettre le contact.",
+          "Étape 2. Allumer feux de croisement.",
+          "Étape 3. Contrôler visuellement gauche/droite.",
+          "Étape 4. Nettoyer si nécessaire.",
+          "Contrôle final : vérifier le résultat (visibilité/indicateur) et remettre les réglages par défaut si nécessaire."
+        ]
+      },
+      "proExplanation": {
+        "principle": "Les feux de route éclairent loin mais éblouissent ; on passe en croisement en présence d’usagers.",
+        "risks": "Éblouissement réciproque ⇒ perte de visibilité, accident.",
+        "how": "Anticiper : dès qu’on détecte un usager en face ou qu’on suit quelqu’un, repasser en croisement.",
+        "exam_tip": "Si l’énoncé dit « en croisant » = couper les feux de route.",
+        "common_errors": "Laisser un délai, « clignoter » au lieu de basculer franchement."
+      }
+    },
+    {
+      "id": "VE-ACT-002",
+      "theme": "ve",
+      "themeLabel": "Vérifications extérieures",
+      "category": "VE",
+      "type": "action",
+      "question": "Vérifier le niveau de liquide de frein (procédure).",
+      "media": null,
+      "choices": null,
+      "correctIndex": null,
+      "answer": "Le niveau doit se situer entre MINI et MAXI sur le bocal.",
+      "explanation": "Le niveau reflète l’état du circuit et l’usure des plaquettes. Risques : Perte d’efficacité/longueur de freinage accrue ; fuite possible. Comment faire : Lire entre MINI/MAXI sur bocal, à plat moteur froid ; si bas → contrôle en atelier. Astuce examen : Réponse : perte d’efficacité. Erreurs fréquentes : Compléter sans chercher la cause.",
+      "difficulty": "medium",
+      "tags": [
+        "frein",
+        "maintenance"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": "exterieur",
+        "steps": [
+          "Stationner à plat, moteur froid",
+          "Ouvrir le capot",
+          "Localiser le bocal de liquide de frein",
+          "Lire le niveau entre MINI/MAXI"
+        ],
+        "safety": "Ne jamais ouvrir le circuit ; si niveau bas ⇒ faire contrôler le système de freinage. Toujours éviter toute manipulation qui détourne l’attention en roulant.",
+        "stepsDetailed": [
+          "Pré‑requis : véhicule immobilisé en sécurité, frein de parking serré.",
+          "Étape 1. Stationner à plat, moteur froid.",
+          "Étape 2. Ouvrir le capot.",
+          "Étape 3. Localiser le bocal de liquide de frein.",
+          "Étape 4. Lire le niveau entre MINI/MAXI.",
+          "Contrôle final : vérifier le résultat (visibilité/indicateur) et remettre les réglages par défaut si nécessaire."
+        ]
+      },
+      "proExplanation": {
+        "principle": "Le niveau reflète l’état du circuit et l’usure des plaquettes.",
+        "risks": "Perte d’efficacité/longueur de freinage accrue ; fuite possible.",
+        "how": "Lire entre MINI/MAXI sur bocal, à plat moteur froid ; si bas → contrôle en atelier.",
+        "exam_tip": "Réponse : perte d’efficacité.",
+        "common_errors": "Compléter sans chercher la cause."
+      }
+    },
+    {
+      "id": "VE-ACT-003",
+      "theme": "ve",
+      "themeLabel": "Vérifications extérieures",
+      "category": "VE",
+      "type": "action",
+      "question": "Contrôler l’état des pneumatiques (procédure).",
+      "media": null,
+      "choices": null,
+      "correctIndex": null,
+      "answer": "Vérifier l’état des flancs, témoin d’usure de bande de roulement et pressions.",
+      "explanation": "Inspecter flancs, bande de roulement (TWI) et pressions assure la sécurité. Risques : Hernie/coupure → éclatement ; usure → allongement des distances. Comment faire : Regarder les 4 pneus, repérer témoins (TWI), mesurer pressions et comparer aux valeurs constructeur. Astuce examen : Citer flancs + TWI + pression = réponse complète. Erreurs fréquentes : Contrôler un seul pneu ; oublier la roue de secours si présente.",
+      "difficulty": "medium",
+      "tags": [
+        "pneus",
+        "sécurité"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": "exterieur",
+        "steps": [
+          "Inspecter les flancs (coupures/hernie)",
+          "Repérer le témoin d’usure (TWI)",
+          "Mesurer les pressions à froid",
+          "Comparer aux valeurs constructeur"
+        ],
+        "safety": "Ne pas rester côté circulation ; porter gilet si besoin. Toujours éviter toute manipulation qui détourne l’attention en roulant.",
+        "stepsDetailed": [
+          "Pré‑requis : véhicule immobilisé en sécurité, frein de parking serré.",
+          "Étape 1. Inspecter les flancs (coupures/hernie).",
+          "Étape 2. Repérer le témoin d’usure (TWI).",
+          "Étape 3. Mesurer les pressions à froid.",
+          "Étape 4. Comparer aux valeurs constructeur.",
+          "Contrôle final : vérifier le résultat (visibilité/indicateur) et remettre les réglages par défaut si nécessaire."
+        ]
+      },
+      "proExplanation": {
+        "principle": "Inspecter flancs, bande de roulement (TWI) et pressions assure la sécurité.",
+        "risks": "Hernie/coupure → éclatement ; usure → allongement des distances.",
+        "how": "Regarder les 4 pneus, repérer témoins (TWI), mesurer pressions et comparer aux valeurs constructeur.",
+        "exam_tip": "Citer flancs + TWI + pression = réponse complète.",
+        "common_errors": "Contrôler un seul pneu ; oublier la roue de secours si présente."
+      }
+    },
+    {
+      "id": "VE-ACT-004",
+      "theme": "ve",
+      "themeLabel": "Vérifications extérieures",
+      "category": "VE",
+      "type": "action",
+      "question": "Ouvrir/fermer le capot en sécurité (procédure).",
+      "media": null,
+      "choices": null,
+      "correctIndex": null,
+      "answer": "Utiliser la commande intérieure puis le verrou secondaire ; refermer et vérifier le verrouillage.",
+      "explanation": "Utiliser la commande intérieure puis le verrou secondaire ; refermer et vérifier le verrouillage.. Finalité : sécurité et conformité routière. Risques : Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation. Comment faire : Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin. Astuce examen : Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…). Erreurs fréquentes : Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque.",
+      "difficulty": "medium",
+      "tags": [
+        "capot"
+      ],
+      "srs": {
+        "state": "new",
+        "lastSeen": null,
+        "due": null,
+        "streak": 0
+      },
+      "viVe": {
+        "context": "exterieur",
+        "steps": [
+          "Tirer la manette d’ouverture",
+          "Déverrouiller la sécurité secondaire",
+          "Soulever et béquiller si nécessaire",
+          "Refermer et vérifier l’enclenchement"
+        ],
+        "safety": "Bien verrouiller pour éviter une ouverture en roulant. Toujours éviter toute manipulation qui détourne l’attention en roulant.",
+        "stepsDetailed": [
+          "Pré‑requis : véhicule immobilisé en sécurité, frein de parking serré.",
+          "Étape 1. Tirer la manette d’ouverture.",
+          "Étape 2. Déverrouiller la sécurité secondaire.",
+          "Étape 3. Soulever et béquiller si nécessaire.",
+          "Étape 4. Refermer et vérifier l’enclenchement.",
+          "Contrôle final : vérifier le résultat (visibilité/indicateur) et remettre les réglages par défaut si nécessaire."
+        ]
+      },
+      "proExplanation": {
+        "principle": "Utiliser la commande intérieure puis le verrou secondaire ; refermer et vérifier le verrouillage.. Finalité : sécurité et conformité routière.",
+        "risks": "Mauvaise compréhension ⇒ comportements dangereux, contre‑visite au CT ou verbalisation.",
+        "how": "Appliquer la procédure constructeur, contrôler le résultat, et corriger immédiatement si besoin.",
+        "exam_tip": "Toujours justifier la réponse par le risque évité (éblouissement, perte d’adhérence, absence de visibilité…).",
+        "common_errors": "Confondre l’objectif, citer un accessoire sans lien, oublier la prévention du risque."
+      }
+    }
+  ]
+}
